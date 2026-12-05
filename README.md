@@ -1,2 +1,2 @@
 # Repository for recipes
-Favorite recipes of Summer 2026
+Favorite recipes of Winter 2026
